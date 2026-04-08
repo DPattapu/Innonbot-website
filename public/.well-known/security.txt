@@ -1,0 +1,8 @@
+# Security Policy for Innobots FLL Team 65637
+# https://innobotsftc.com
+
+Contact: mailto:team@innobotsftc.com
+Expires: 2026-12-31T23:59:59.000Z
+Preferred-Languages: en
+Canonical: https://innobotsftc.com/.well-known/security.txt
+

@@ -1,0 +1,34 @@
+# robots.txt for Innobots FLL Team 65637
+# https://www.innobotsftc.com
+
+# Sitemap location
+Sitemap: https://www.innobotsftc.com/sitemap.xml
+
+# Default rules for all crawlers
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /_next/static/
+Disallow: /points
+Crawl-delay: 1
+
+# Google - no crawl delay for optimal indexing
+User-agent: Googlebot
+Disallow: /api/
+Crawl-delay: 0
+
+User-agent: Googlebot-Image
+Allow: /images/
+
+# Social media crawlers - allow immediate access for cards
+User-agent: facebookexternalhit
+User-agent: Twitterbot
+Crawl-delay: 0
+
+# Block aggressive crawlers
+User-agent: AhrefsBot
+User-agent: SemrushBot
+User-agent: MJ12bot
+User-agent: DotBot
+Disallow: /
+
