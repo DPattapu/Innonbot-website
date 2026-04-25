@@ -33,7 +33,7 @@ export default function MembersPage() {
             {/* Active Members */}
             <section className="py-10 md:py-12 relative">
                 <div className="container-custom">
-                    <div className="grid grid-cols-[repeat(auto-fit,minmax(280px,380px))] gap-8 items-stretch justify-center">
+                    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 items-stretch justify-center">
                         {members.map((member, index) => (
                             <MemberCard
                                 key={member.id}

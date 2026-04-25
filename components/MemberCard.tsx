@@ -22,7 +22,7 @@ export default function MemberCard({
                 }`}
         >
             {/* Image Section — tall area so portraits read clearly; width follows the card column */}
-            <div className="relative h-80 md:h-96 lg:h-112 w-full overflow-hidden">
+            <div className="relative h-112 md:h-112 lg:h-112 w-full overflow-hidden">
                 <div className="relative w-full h-full">
                     <Image
                         src={member.image}
