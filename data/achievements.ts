@@ -21,30 +21,12 @@ import { Achievement } from "@/lib/types";
 
 export const achievements: Achievement[] = [
     {
-        id: "2025-state-control",
-        title: "2025 Iowa State Championship",
-        award: "Control (Programming) Award",
-        place: "2nd Place",
-        icon: "silver",
-        year: 2025,
-        eventName: "Iowa State Championship",
-    },
-    {
-        id: "2025-coral-sea-control",
-        title: "2025 Coral Sea League Championship",
-        award: "Control (Programming) Award",
+        id: "2026-iowa-state-champions-award",
+        title: "2026 Iowa State Championship Award",
+        award: "Iowa State Championship Award",
         place: "1st Place",
         icon: "gold",
-        year: 2025,
-        eventName: "Coral Sea League Championship",
-    },
-    {
-        id: "2024-pollock-control",
-        title: "2024 Pollock League Championship",
-        award: "Control (Programming) Award",
-        place: "2nd Place",
-        icon: "silver",
-        year: 2024,
-        eventName: "Pollock League Championship",
-    },
+        year: 2026,
+        eventName: "Iowa State Championship",
+    }
 ];

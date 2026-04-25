@@ -14,7 +14,7 @@ export default function MemberCard({
 }: MemberCardProps) {
     return (
         <div
-            className={`relative overflow-hidden rounded-2xl bg-gradient-to-br flex flex-col ${member.executive
+            className={`relative overflow-hidden rounded-2xl bg-gradient-to-br flex flex-col h-full w-full max-w-[380px] ${member.executive
                 ? "from-elite-gold/10 via-[#0a0a0a] to-[#0a0a0a] border border-elite-gold/30"
                 : member.isAlumni
                     ? "from-gear-gray/10 via-[#0a0a0a] to-[#0a0a0a] border border-gear-gray/20 opacity-90"

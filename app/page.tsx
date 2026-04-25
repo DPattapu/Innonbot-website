@@ -3,6 +3,7 @@ import Image from "next/image";
 import { getAchievements, getRankings } from "@/lib/ftc-api";
 import { teamInfo } from "@/data/team-info";
 import { seasons } from "@/data/seasons";
+import { achievements as staticAchievements } from "@/data/achievements";
 import AchievementCard from "@/components/AchievementCard";
 import ScrollDownIndicator from "@/components/ScrollDownIndicator";
 import Livestream from "@/components/Livestream";
@@ -12,7 +13,11 @@ import { ArrowRightIcon, ChartBarIcon, EmailIcon } from "@/components/Icons";
 export const revalidate = 300; // Revalidate every 5 minutes
 
 export default async function Home() {
-    const achievements = await getAchievements();
+    const apiAchievements = await getAchievements();
+    const achievements =
+        apiAchievements && apiAchievements.length > 0
+            ? apiAchievements
+            : staticAchievements;
     const rankings = await getRankings();
 
     return (

@@ -57,7 +57,7 @@ export const seasons: Season[] = [
         ],
         gallery: [
             {
-                image: "/images/seasons/bobot.jpeg",
+                image: "/images/seasons/.jpeg",
                 title: "Decode Robot",
                 description:
                     "Our first robot for the 2025-2026 Decode season, ready to take on the challenge.",
@@ -74,34 +74,10 @@ export const seasons: Season[] = [
         phases: [],
         gallery: [
             {
-                image: "/images/seasons/robotpic1.png",
+                image: "/images/seasons/",
                 title: "Build Session",
                 description:
                     "Working hard on our 2024-25 competition robot during a build session.",
-            },
-            {
-                image: "/images/seasons/robotpic2.png",
-                title: "Competition Day",
-                description:
-                    "Showcasing our robot's dual slide mechanism, enabling both vertical and horizontal movement for efficient scoring.",
-            },
-            {
-                image: "/images/seasons/robotpic3.png",
-                title: "Precision & Performance",
-                description:
-                    "Our robot's advanced design and coding allow for smooth navigation and precise movements during competition.",
-            },
-            {
-                image: "/images/seasons/awardpicwithmembers.png",
-                title: "Teamwork & Success",
-                description:
-                    "Our dedication and collaboration helped us win the Control Award, proving that teamwork can achieve anything!",
-            },
-            {
-                image: "/images/seasons/iowa-state-championship-2025.jpeg",
-                title: "2024-2025 Iowa State Championship",
-                description:
-                    "Our team at the 2024-2025 FTC Iowa State Championship in Coralville, Iowa, showcasing our robot and celebrating our achievements.",
             },
         ],
     },
